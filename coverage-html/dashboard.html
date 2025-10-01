@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for /Users/can/Projects/proManage/app</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="_css/bootstrap.min.css?v=11.0.11" rel="stylesheet" type="text/css">
+  <link href="_css/nv.d3.min.css?v=11.0.11" rel="stylesheet" type="text/css">
+  <link href="_css/style.css?v=11.0.11" rel="stylesheet" type="text/css">
+  <link href="_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="index.html">/Users/can/Projects/proManage/app</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Exceptions/Handler.php.html#14">App\Exceptions\Handler</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Requests/Task/DestroyRequest.php.html#7">App\Http\Requests\Task\DestroyRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Providers/AuthServiceProvider.php.html#13">App\Providers\AuthServiceProvider</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#7">App\Traits\CommonQueryScopes</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Jobs/SendTaskAssignmentNotification.php.html#16">App\Jobs\SendTaskAssignmentNotification</a></td><td class="text-right">44%</td></tr>
+       <tr><td><a href="Models/Comment.php.html#9">App\Models\Comment</a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#7">App\Policies\TaskPolicy</a></td><td class="text-right">53%</td></tr>
+       <tr><td><a href="Models/User.php.html#12">App\Models\User</a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#12">App\Services\AbstractService</a></td><td class="text-right">61%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#10">App\Services\TaskService</a></td><td class="text-right">63%</td></tr>
+       <tr><td><a href="Policies/CommentPolicy.php.html#7">App\Policies\CommentPolicy</a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#9">App\Services\ProjectService</a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#9">App\Services\CommentService</a></td><td class="text-right">71%</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#7">App\Policies\ProjectPolicy</a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Traits/UserScoped.php.html#9">App\Traits\UserScoped</a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Http/Controllers/TaskController.php.html#14">App\Http\Controllers\TaskController</a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="Services/TaskAssignmentService.php.html#13">App\Services\TaskAssignmentService</a></td><td class="text-right">85%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Exceptions/Handler.php.html#14">App\Exceptions\Handler</a></td><td class="text-right">306</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#7">App\Traits\CommonQueryScopes</a></td><td class="text-right">132</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#10">App\Services\TaskService</a></td><td class="text-right">94</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#12">App\Services\AbstractService</a></td><td class="text-right">57</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#9">App\Services\ProjectService</a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="Services/TaskAssignmentService.php.html#13">App\Services\TaskAssignmentService</a></td><td class="text-right">32</td></tr>
+       <tr><td><a href="Policies/CommentPolicy.php.html#7">App\Policies\CommentPolicy</a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#9">App\Services\CommentService</a></td><td class="text-right">29</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#7">App\Policies\TaskPolicy</a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#7">App\Policies\ProjectPolicy</a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="Traits/UserScoped.php.html#9">App\Traits\UserScoped</a></td><td class="text-right">5</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Exceptions/Handler.php.html#30"><abbr title="App\Exceptions\Handler::register">register</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#44"><abbr title="App\Exceptions\Handler::render">render</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#61"><abbr title="App\Exceptions\Handler::handleApiException">handleApiException</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#82"><abbr title="App\Exceptions\Handler::getStatusCode">getStatusCode</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#109"><abbr title="App\Exceptions\Handler::getMessage">getMessage</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#132"><abbr title="App\Exceptions\Handler::getErrors">getErrors</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/TaskController.php.html#98"><abbr title="App\Http\Controllers\TaskController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Requests/Task/DestroyRequest.php.html#12"><abbr title="App\Http\Requests\Task\DestroyRequest::authorizePermission">authorizePermission</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Requests/Task/DestroyRequest.php.html#22"><abbr title="App\Http\Requests\Task\DestroyRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Jobs/SendTaskAssignmentNotification.php.html#44"><abbr title="App\Jobs\SendTaskAssignmentNotification::failed">failed</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/Comment.php.html#47"><abbr title="App\Models\Comment::scopeActive">scopeActive</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/Comment.php.html#55"><abbr title="App\Models\Comment::scopeByStatus">scopeByStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/User.php.html#53"><abbr title="App\Models\User::projects">projects</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/User.php.html#58"><abbr title="App\Models\User::tasks">tasks</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/User.php.html#63"><abbr title="App\Models\User::comments">comments</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#53"><abbr title="App\Policies\TaskPolicy::delete">delete</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Providers/AuthServiceProvider.php.html#21"><abbr title="App\Providers\AuthServiceProvider::boot">boot</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#63"><abbr title="App\Services\AbstractService::applyUserFilters">applyUserFilters</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#102"><abbr title="App\Services\AbstractService::getPaginatedResults">getPaginatedResults</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#110"><abbr title="App\Services\AbstractService::logError">logError</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#149"><abbr title="App\Services\AbstractService::delete">delete</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#16"><abbr title="App\Traits\CommonQueryScopes::scopeFilterByStatus">scopeFilterByStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#32"><abbr title="App\Traits\CommonQueryScopes::scopeSearchByTitle">scopeSearchByTitle</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#44"><abbr title="App\Traits\CommonQueryScopes::scopeFilterByStatuses">scopeFilterByStatuses</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#56"><abbr title="App\Traits\CommonQueryScopes::scopeSearchByTitleInsensitive">scopeSearchByTitleInsensitive</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#68"><abbr title="App\Traits\CommonQueryScopes::scopeExcludeStatus">scopeExcludeStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#84"><abbr title="App\Traits\CommonQueryScopes::scopeSearchByTitleAndDescription">scopeSearchByTitleAndDescription</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#98"><abbr title="App\Traits\CommonQueryScopes::scopeActive">scopeActive</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#109"><abbr title="App\Traits\CommonQueryScopes::scopeCompleted">scopeCompleted</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#120"><abbr title="App\Traits\CommonQueryScopes::scopePending">scopePending</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Traits/UserScoped.php.html#33"><abbr title="App\Traits\UserScoped::forUser">forUser</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#138"><abbr title="App\Services\CommentService::updateComment">updateComment</abbr></a></td><td class="text-right">25%</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#154"><abbr title="App\Services\CommentService::deleteComment">deleteComment</abbr></a></td><td class="text-right">25%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#229"><abbr title="App\Services\ProjectService::clearCacheByPattern">clearCacheByPattern</abbr></a></td><td class="text-right">25%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#172"><abbr title="App\Services\TaskService::deleteTask">deleteTask</abbr></a></td><td class="text-right">25%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#213"><abbr title="App\Services\TaskService::updateTaskStatus">updateTaskStatus</abbr></a></td><td class="text-right">25%</td></tr>
+       <tr><td><a href="Policies/CommentPolicy.php.html#15"><abbr title="App\Policies\CommentPolicy::view">view</abbr></a></td><td class="text-right">28%</td></tr>
+       <tr><td><a href="Services/TaskAssignmentService.php.html#228"><abbr title="App\Services\TaskAssignmentService::sendTaskAssignmentNotification">sendTaskAssignmentNotification</abbr></a></td><td class="text-right">33%</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#18"><abbr title="App\Policies\TaskPolicy::view">view</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#38"><abbr title="App\Policies\TaskPolicy::update">update</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#170"><abbr title="App\Services\ProjectService::deleteProject">deleteProject</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#231"><abbr title="App\Services\TaskService::sendTaskAssignmentNotification">sendTaskAssignmentNotification</abbr></a></td><td class="text-right">45%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#149"><abbr title="App\Services\ProjectService::updateProject">updateProject</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#117"><abbr title="App\Services\CommentService::createComment">createComment</abbr></a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#190"><abbr title="App\Services\TaskService::assignTask">assignTask</abbr></a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#93"><abbr title="App\Services\CommentService::getTaskComments">getTaskComments</abbr></a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#148"><abbr title="App\Services\TaskService::updateTask">updateTask</abbr></a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#15"><abbr title="App\Policies\ProjectPolicy::view">view</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#32"><abbr title="App\Policies\ProjectPolicy::update">update</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#43"><abbr title="App\Policies\ProjectPolicy::delete">delete</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#123"><abbr title="App\Services\ProjectService::createProject">createProject</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#203"><abbr title="App\Services\ProjectService::clearProjectCaches">clearProjectCaches</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#92"><abbr title="App\Services\TaskService::getProjectTasks">getProjectTasks</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#121"><abbr title="App\Services\TaskService::createTask">createTask</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#33"><abbr title="App\Services\ProjectService::getAllProjects">getAllProjects</abbr></a></td><td class="text-right">70%</td></tr>
+       <tr><td><a href="Services/TaskAssignmentService.php.html#173"><abbr title="App\Services\TaskAssignmentService::userCanBeAssignedToProject">userCanBeAssignedToProject</abbr></a></td><td class="text-right">71%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#76"><abbr title="App\Services\AbstractService::applyProjectUserFilters">applyProjectUserFilters</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#89"><abbr title="App\Services\AbstractService::applyTaskUserFilters">applyTaskUserFilters</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#63"><abbr title="App\Services\ProjectService::getDashboardProjects">getDashboardProjects</abbr></a></td><td class="text-right">78%</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#92"><abbr title="App\Services\ProjectService::getProjectStatistics">getProjectStatistics</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#34"><abbr title="App\Services\TaskService::getAllTasks">getAllTasks</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#34"><abbr title="App\Services\CommentService::getAllComments">getAllComments</abbr></a></td><td class="text-right">88%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Policies/CommentPolicy.php.html#15"><abbr title="App\Policies\CommentPolicy::view">view</abbr></a></td><td class="text-right">46</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#82"><abbr title="App\Exceptions\Handler::getStatusCode">getStatusCode</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#109"><abbr title="App\Exceptions\Handler::getMessage">getMessage</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#229"><abbr title="App\Services\ProjectService::clearCacheByPattern">clearCacheByPattern</abbr></a></td><td class="text-right">21</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#63"><abbr title="App\Services\AbstractService::applyUserFilters">applyUserFilters</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#132"><abbr title="App\Exceptions\Handler::getErrors">getErrors</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#231"><abbr title="App\Services\TaskService::sendTaskAssignmentNotification">sendTaskAssignmentNotification</abbr></a></td><td class="text-right">11</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#34"><abbr title="App\Services\TaskService::getAllTasks">getAllTasks</abbr></a></td><td class="text-right">10</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#34"><abbr title="App\Services\CommentService::getAllComments">getAllComments</abbr></a></td><td class="text-right">10</td></tr>
+       <tr><td><a href="Services/TaskAssignmentService.php.html#173"><abbr title="App\Services\TaskAssignmentService::userCanBeAssignedToProject">userCanBeAssignedToProject</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Exceptions/Handler.php.html#44"><abbr title="App\Exceptions\Handler::render">render</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#16"><abbr title="App\Traits\CommonQueryScopes::scopeFilterByStatus">scopeFilterByStatus</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Traits/CommonQueryScopes.php.html#68"><abbr title="App\Traits\CommonQueryScopes::scopeExcludeStatus">scopeExcludeStatus</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Services/TaskAssignmentService.php.html#228"><abbr title="App\Services\TaskAssignmentService::sendTaskAssignmentNotification">sendTaskAssignmentNotification</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#18"><abbr title="App\Policies\TaskPolicy::view">view</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Policies/TaskPolicy.php.html#38"><abbr title="App\Policies\TaskPolicy::update">update</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#148"><abbr title="App\Services\TaskService::updateTask">updateTask</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#121"><abbr title="App\Services\TaskService::createTask">createTask</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#76"><abbr title="App\Services\AbstractService::applyProjectUserFilters">applyProjectUserFilters</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Services/AbstractService.php.html#89"><abbr title="App\Services\AbstractService::applyTaskUserFilters">applyTaskUserFilters</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#138"><abbr title="App\Services\CommentService::updateComment">updateComment</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#154"><abbr title="App\Services\CommentService::deleteComment">deleteComment</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#172"><abbr title="App\Services\TaskService::deleteTask">deleteTask</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#213"><abbr title="App\Services\TaskService::updateTaskStatus">updateTaskStatus</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#92"><abbr title="App\Services\TaskService::getProjectTasks">getProjectTasks</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#170"><abbr title="App\Services\ProjectService::deleteProject">deleteProject</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#149"><abbr title="App\Services\ProjectService::updateProject">updateProject</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#117"><abbr title="App\Services\CommentService::createComment">createComment</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/TaskService.php.html#190"><abbr title="App\Services\TaskService::assignTask">assignTask</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/CommentService.php.html#93"><abbr title="App\Services\CommentService::getTaskComments">getTaskComments</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#15"><abbr title="App\Policies\ProjectPolicy::view">view</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#32"><abbr title="App\Policies\ProjectPolicy::update">update</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Policies/ProjectPolicy.php.html#43"><abbr title="App\Policies\ProjectPolicy::delete">delete</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#123"><abbr title="App\Services\ProjectService::createProject">createProject</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#203"><abbr title="App\Services\ProjectService::clearProjectCaches">clearProjectCaches</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#33"><abbr title="App\Services\ProjectService::getAllProjects">getAllProjects</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#63"><abbr title="App\Services\ProjectService::getDashboardProjects">getDashboardProjects</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Services/ProjectService.php.html#92"><abbr title="App\Services\ProjectService::getProjectStatistics">getProjectStatistics</abbr></a></td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 11.0.11</a> using <a href="https://www.php.net/" target="_top">PHP 8.3.12</a> and <a href="https://phpunit.de/">PHPUnit 11.5.42</a> at Wed Oct 1 12:25:21 UTC 2025.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="_js/jquery.min.js?v=11.0.11" type="text/javascript"></script>
+  <script src="_js/d3.min.js?v=11.0.11" type="text/javascript"></script>
+  <script src="_js/nv.d3.min.js?v=11.0.11" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([4,0,0,0,0,1,3,4,3,2,0,28], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([31,0,0,6,1,4,3,9,5,3,1,111], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[0,17,"<a href=\"Exceptions\/Handler.php.html#14\">App\\Exceptions\\Handler<\/a>"],[100,5,"<a href=\"Http\/Controllers\/AuthController.php.html#10\">App\\Http\\Controllers\\AuthController<\/a>"],[100,9,"<a href=\"Http\/Controllers\/CommentController.php.html#14\">App\\Http\\Controllers\\CommentController<\/a>"],[100,7,"<a href=\"Http\/Controllers\/Controller.php.html#13\">App\\Http\\Controllers\\Controller<\/a>"],[100,6,"<a href=\"Http\/Controllers\/ProjectController.php.html#12\">App\\Http\\Controllers\\ProjectController<\/a>"],[85.71428571428571,7,"<a href=\"Http\/Controllers\/TaskController.php.html#14\">App\\Http\\Controllers\\TaskController<\/a>"],[100,1,"<a href=\"Http\/Middleware\/LogUserActivity.php.html#10\">App\\Http\\Middleware\\LogUserActivity<\/a>"],[100,3,"<a href=\"Http\/Requests\/AbstractRequest.php.html#8\">App\\Http\\Requests\\AbstractRequest<\/a>"],[100,0,"<a href=\"Http\/Requests\/Comment\/AbstractCommentRequest.php.html#7\">App\\Http\\Requests\\Comment\\AbstractCommentRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Comment\/DestroyRequest.php.html#7\">App\\Http\\Requests\\Comment\\DestroyRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Comment\/IndexRequest.php.html#7\">App\\Http\\Requests\\Comment\\IndexRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Comment\/ShowRequest.php.html#7\">App\\Http\\Requests\\Comment\\ShowRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Comment\/StoreRequest.php.html#7\">App\\Http\\Requests\\Comment\\StoreRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Comment\/StoreTaskCommentRequest.php.html#7\">App\\Http\\Requests\\Comment\\StoreTaskCommentRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Comment\/UpdateRequest.php.html#8\">App\\Http\\Requests\\Comment\\UpdateRequest<\/a>"],[100,0,"<a href=\"Http\/Requests\/Project\/AbstractProjectRequest.php.html#7\">App\\Http\\Requests\\Project\\AbstractProjectRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Project\/DestroyRequest.php.html#7\">App\\Http\\Requests\\Project\\DestroyRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Project\/IndexRequest.php.html#7\">App\\Http\\Requests\\Project\\IndexRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Project\/ShowRequest.php.html#7\">App\\Http\\Requests\\Project\\ShowRequest<\/a>"],[100,3,"<a href=\"Http\/Requests\/Project\/StoreRequest.php.html#7\">App\\Http\\Requests\\Project\\StoreRequest<\/a>"],[100,3,"<a href=\"Http\/Requests\/Project\/UpdateRequest.php.html#7\">App\\Http\\Requests\\Project\\UpdateRequest<\/a>"],[100,0,"<a href=\"Http\/Requests\/Task\/AbstractTaskRequest.php.html#7\">App\\Http\\Requests\\Task\\AbstractTaskRequest<\/a>"],[0,2,"<a href=\"Http\/Requests\/Task\/DestroyRequest.php.html#7\">App\\Http\\Requests\\Task\\DestroyRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Task\/IndexRequest.php.html#7\">App\\Http\\Requests\\Task\\IndexRequest<\/a>"],[100,2,"<a href=\"Http\/Requests\/Task\/ShowRequest.php.html#7\">App\\Http\\Requests\\Task\\ShowRequest<\/a>"],[100,3,"<a href=\"Http\/Requests\/Task\/StoreRequest.php.html#7\">App\\Http\\Requests\\Task\\StoreRequest<\/a>"],[100,3,"<a href=\"Http\/Requests\/Task\/UpdateRequest.php.html#7\">App\\Http\\Requests\\Task\\UpdateRequest<\/a>"],[44.44444444444444,3,"<a href=\"Jobs\/SendTaskAssignmentNotification.php.html#16\">App\\Jobs\\SendTaskAssignmentNotification<\/a>"],[100,4,"<a href=\"Mail\/TaskAssignedNotification.php.html#13\">App\\Mail\\TaskAssignedNotification<\/a>"],[50,4,"<a href=\"Models\/Comment.php.html#9\">App\\Models\\Comment<\/a>"],[100,3,"<a href=\"Models\/Project.php.html#9\">App\\Models\\Project<\/a>"],[100,3,"<a href=\"Models\/Task.php.html#10\">App\\Models\\Task<\/a>"],[57.14285714285714,4,"<a href=\"Models\/User.php.html#12\">App\\Models\\User<\/a>"],[66.66666666666666,18,"<a href=\"Policies\/CommentPolicy.php.html#7\">App\\Policies\\CommentPolicy<\/a>"],[72.72727272727273,8,"<a href=\"Policies\/ProjectPolicy.php.html#7\">App\\Policies\\ProjectPolicy<\/a>"],[53.333333333333336,10,"<a href=\"Policies\/TaskPolicy.php.html#7\">App\\Policies\\TaskPolicy<\/a>"],[100,2,"<a href=\"Providers\/AppServiceProvider.php.html#7\">App\\Providers\\AppServiceProvider<\/a>"],[0,1,"<a href=\"Providers\/AuthServiceProvider.php.html#13\">App\\Providers\\AuthServiceProvider<\/a>"],[61.111111111111114,24,"<a href=\"Services\/AbstractService.php.html#12\">App\\Services\\AbstractService<\/a>"],[71.15384615384616,20,"<a href=\"Services\/CommentService.php.html#9\">App\\Services\\CommentService<\/a>"],[66.66666666666666,23,"<a href=\"Services\/ProjectService.php.html#9\">App\\Services\\ProjectService<\/a>"],[85.9375,30,"<a href=\"Services\/TaskAssignmentService.php.html#13\">App\\Services\\TaskAssignmentService<\/a>"],[63.51351351351351,35,"<a href=\"Services\/TaskService.php.html#10\">App\\Services\\TaskService<\/a>"],[0,11,"<a href=\"Traits\/CommonQueryScopes.php.html#7\">App\\Traits\\CommonQueryScopes<\/a>"],[75,5,"<a href=\"Traits\/UserScoped.php.html#9\">App\\Traits\\UserScoped<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[0,1,"<a href=\"Exceptions\/Handler.php.html#30\">App\\Exceptions\\Handler::register<\/a>"],[0,2,"<a href=\"Exceptions\/Handler.php.html#44\">App\\Exceptions\\Handler::render<\/a>"],[0,1,"<a href=\"Exceptions\/Handler.php.html#61\">App\\Exceptions\\Handler::handleApiException<\/a>"],[0,5,"<a href=\"Exceptions\/Handler.php.html#82\">App\\Exceptions\\Handler::getStatusCode<\/a>"],[0,5,"<a href=\"Exceptions\/Handler.php.html#109\">App\\Exceptions\\Handler::getMessage<\/a>"],[0,3,"<a href=\"Exceptions\/Handler.php.html#132\">App\\Exceptions\\Handler::getErrors<\/a>"],[100,1,"<a href=\"Http\/Controllers\/AuthController.php.html#12\">App\\Http\\Controllers\\AuthController::register<\/a>"],[100,3,"<a href=\"Http\/Controllers\/AuthController.php.html#36\">App\\Http\\Controllers\\AuthController::login<\/a>"],[100,1,"<a href=\"Http\/Controllers\/AuthController.php.html#57\">App\\Http\\Controllers\\AuthController::logout<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#21\">App\\Http\\Controllers\\CommentController::__construct<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#31\">App\\Http\\Controllers\\CommentController::index<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#49\">App\\Http\\Controllers\\CommentController::show<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#63\">App\\Http\\Controllers\\CommentController::store<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#81\">App\\Http\\Controllers\\CommentController::update<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#98\">App\\Http\\Controllers\\CommentController::destroy<\/a>"],[100,1,"<a href=\"Http\/Controllers\/CommentController.php.html#115\">App\\Http\\Controllers\\CommentController::taskComments<\/a>"],[100,2,"<a href=\"Http\/Controllers\/CommentController.php.html#133\">App\\Http\\Controllers\\CommentController::addCommentToTask<\/a>"],[100,1,"<a href=\"Http\/Controllers\/Controller.php.html#28\">App\\Http\\Controllers\\Controller::getTabulatorSearchKey<\/a>"],[100,2,"<a href=\"Http\/Controllers\/Controller.php.html#46\">App\\Http\\Controllers\\Controller::successfulResponse<\/a>"],[100,2,"<a href=\"Http\/Controllers\/Controller.php.html#65\">App\\Http\\Controllers\\Controller::errorResponse<\/a>"],[100,2,"<a href=\"Http\/Controllers\/Controller.php.html#84\">App\\Http\\Controllers\\Controller::jsonResponseWithPagination<\/a>"],[100,1,"<a href=\"Http\/Controllers\/ProjectController.php.html#19\">App\\Http\\Controllers\\ProjectController::__construct<\/a>"],[100,1,"<a href=\"Http\/Controllers\/ProjectController.php.html#29\">App\\Http\\Controllers\\ProjectController::index<\/a>"],[100,1,"<a href=\"Http\/Controllers\/ProjectController.php.html#47\">App\\Http\\Controllers\\ProjectController::show<\/a>"],[100,1,"<a href=\"Http\/Controllers\/ProjectController.php.html#61\">App\\Http\\Controllers\\ProjectController::store<\/a>"],[100,1,"<a href=\"Http\/Controllers\/ProjectController.php.html#79\">App\\Http\\Controllers\\ProjectController::update<\/a>"],[100,1,"<a href=\"Http\/Controllers\/ProjectController.php.html#96\">App\\Http\\Controllers\\ProjectController::destroy<\/a>"],[100,1,"<a href=\"Http\/Controllers\/TaskController.php.html#21\">App\\Http\\Controllers\\TaskController::__construct<\/a>"],[100,1,"<a href=\"Http\/Controllers\/TaskController.php.html#31\">App\\Http\\Controllers\\TaskController::index<\/a>"],[100,1,"<a href=\"Http\/Controllers\/TaskController.php.html#49\">App\\Http\\Controllers\\TaskController::show<\/a>"],[100,1,"<a href=\"Http\/Controllers\/TaskController.php.html#63\">App\\Http\\Controllers\\TaskController::store<\/a>"],[100,1,"<a href=\"Http\/Controllers\/TaskController.php.html#81\">App\\Http\\Controllers\\TaskController::update<\/a>"],[0,1,"<a href=\"Http\/Controllers\/TaskController.php.html#98\">App\\Http\\Controllers\\TaskController::destroy<\/a>"],[100,1,"<a href=\"Http\/Controllers\/TaskController.php.html#115\">App\\Http\\Controllers\\TaskController::projectTasks<\/a>"],[100,1,"<a href=\"Http\/Middleware\/LogUserActivity.php.html#17\">App\\Http\\Middleware\\LogUserActivity::handle<\/a>"],[100,2,"<a href=\"Http\/Requests\/AbstractRequest.php.html#26\">App\\Http\\Requests\\AbstractRequest::getTheModel<\/a>"],[100,0,"<a href=\"Http\/Requests\/AbstractRequest.php.html#33\">App\\Http\\Requests\\AbstractRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/AbstractRequest.php.html#35\">App\\Http\\Requests\\AbstractRequest::authorize<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/DestroyRequest.php.html#12\">App\\Http\\Requests\\Comment\\DestroyRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/DestroyRequest.php.html#22\">App\\Http\\Requests\\Comment\\DestroyRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/IndexRequest.php.html#17\">App\\Http\\Requests\\Comment\\IndexRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/IndexRequest.php.html#27\">App\\Http\\Requests\\Comment\\IndexRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/ShowRequest.php.html#12\">App\\Http\\Requests\\Comment\\ShowRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/ShowRequest.php.html#22\">App\\Http\\Requests\\Comment\\ShowRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/StoreRequest.php.html#17\">App\\Http\\Requests\\Comment\\StoreRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/StoreRequest.php.html#27\">App\\Http\\Requests\\Comment\\StoreRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/StoreTaskCommentRequest.php.html#17\">App\\Http\\Requests\\Comment\\StoreTaskCommentRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/StoreTaskCommentRequest.php.html#27\">App\\Http\\Requests\\Comment\\StoreTaskCommentRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/UpdateRequest.php.html#13\">App\\Http\\Requests\\Comment\\UpdateRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Comment\/UpdateRequest.php.html#23\">App\\Http\\Requests\\Comment\\UpdateRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/DestroyRequest.php.html#12\">App\\Http\\Requests\\Project\\DestroyRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/DestroyRequest.php.html#22\">App\\Http\\Requests\\Project\\DestroyRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/IndexRequest.php.html#17\">App\\Http\\Requests\\Project\\IndexRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/IndexRequest.php.html#27\">App\\Http\\Requests\\Project\\IndexRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/ShowRequest.php.html#12\">App\\Http\\Requests\\Project\\ShowRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/ShowRequest.php.html#22\">App\\Http\\Requests\\Project\\ShowRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/StoreRequest.php.html#17\">App\\Http\\Requests\\Project\\StoreRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/StoreRequest.php.html#27\">App\\Http\\Requests\\Project\\StoreRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/StoreRequest.php.html#41\">App\\Http\\Requests\\Project\\StoreRequest::messages<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/UpdateRequest.php.html#12\">App\\Http\\Requests\\Project\\UpdateRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/UpdateRequest.php.html#22\">App\\Http\\Requests\\Project\\UpdateRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Project\/UpdateRequest.php.html#36\">App\\Http\\Requests\\Project\\UpdateRequest::messages<\/a>"],[0,1,"<a href=\"Http\/Requests\/Task\/DestroyRequest.php.html#12\">App\\Http\\Requests\\Task\\DestroyRequest::authorizePermission<\/a>"],[0,1,"<a href=\"Http\/Requests\/Task\/DestroyRequest.php.html#22\">App\\Http\\Requests\\Task\\DestroyRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/IndexRequest.php.html#17\">App\\Http\\Requests\\Task\\IndexRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/IndexRequest.php.html#27\">App\\Http\\Requests\\Task\\IndexRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/ShowRequest.php.html#12\">App\\Http\\Requests\\Task\\ShowRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/ShowRequest.php.html#22\">App\\Http\\Requests\\Task\\ShowRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/StoreRequest.php.html#17\">App\\Http\\Requests\\Task\\StoreRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/StoreRequest.php.html#27\">App\\Http\\Requests\\Task\\StoreRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/StoreRequest.php.html#45\">App\\Http\\Requests\\Task\\StoreRequest::messages<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/UpdateRequest.php.html#12\">App\\Http\\Requests\\Task\\UpdateRequest::authorizePermission<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/UpdateRequest.php.html#22\">App\\Http\\Requests\\Task\\UpdateRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/Task\/UpdateRequest.php.html#39\">App\\Http\\Requests\\Task\\UpdateRequest::messages<\/a>"],[100,1,"<a href=\"Jobs\/SendTaskAssignmentNotification.php.html#26\">App\\Jobs\\SendTaskAssignmentNotification::__construct<\/a>"],[100,1,"<a href=\"Jobs\/SendTaskAssignmentNotification.php.html#35\">App\\Jobs\\SendTaskAssignmentNotification::handle<\/a>"],[0,1,"<a href=\"Jobs\/SendTaskAssignmentNotification.php.html#44\">App\\Jobs\\SendTaskAssignmentNotification::failed<\/a>"],[100,1,"<a href=\"Mail\/TaskAssignedNotification.php.html#23\">App\\Mail\\TaskAssignedNotification::__construct<\/a>"],[100,1,"<a href=\"Mail\/TaskAssignedNotification.php.html#32\">App\\Mail\\TaskAssignedNotification::envelope<\/a>"],[100,1,"<a href=\"Mail\/TaskAssignedNotification.php.html#42\">App\\Mail\\TaskAssignedNotification::content<\/a>"],[100,1,"<a href=\"Mail\/TaskAssignedNotification.php.html#59\">App\\Mail\\TaskAssignedNotification::attachments<\/a>"],[100,1,"<a href=\"Models\/Comment.php.html#31\">App\\Models\\Comment::task<\/a>"],[100,1,"<a href=\"Models\/Comment.php.html#39\">App\\Models\\Comment::user<\/a>"],[0,1,"<a href=\"Models\/Comment.php.html#47\">App\\Models\\Comment::scopeActive<\/a>"],[0,1,"<a href=\"Models\/Comment.php.html#55\">App\\Models\\Comment::scopeByStatus<\/a>"],[100,1,"<a href=\"Models\/Project.php.html#29\">App\\Models\\Project::creator<\/a>"],[100,1,"<a href=\"Models\/Project.php.html#37\">App\\Models\\Project::tasks<\/a>"],[100,1,"<a href=\"Models\/Project.php.html#45\">App\\Models\\Project::users<\/a>"],[100,1,"<a href=\"Models\/Task.php.html#36\">App\\Models\\Task::project<\/a>"],[100,1,"<a href=\"Models\/Task.php.html#44\">App\\Models\\Task::user<\/a>"],[100,1,"<a href=\"Models\/Task.php.html#52\">App\\Models\\Task::comments<\/a>"],[100,1,"<a href=\"Models\/User.php.html#45\">App\\Models\\User::casts<\/a>"],[0,1,"<a href=\"Models\/User.php.html#53\">App\\Models\\User::projects<\/a>"],[0,1,"<a href=\"Models\/User.php.html#58\">App\\Models\\User::tasks<\/a>"],[0,1,"<a href=\"Models\/User.php.html#63\">App\\Models\\User::comments<\/a>"],[100,1,"<a href=\"Policies\/CommentPolicy.php.html#9\">App\\Policies\\CommentPolicy::viewAny<\/a>"],[28.57142857142857,10,"<a href=\"Policies\/CommentPolicy.php.html#15\">App\\Policies\\CommentPolicy::view<\/a>"],[100,1,"<a href=\"Policies\/CommentPolicy.php.html#36\">App\\Policies\\CommentPolicy::create<\/a>"],[100,3,"<a href=\"Policies\/CommentPolicy.php.html#41\">App\\Policies\\CommentPolicy::update<\/a>"],[100,3,"<a href=\"Policies\/CommentPolicy.php.html#52\">App\\Policies\\CommentPolicy::delete<\/a>"],[100,1,"<a href=\"Policies\/ProjectPolicy.php.html#9\">App\\Policies\\ProjectPolicy::viewAny<\/a>"],[66.66666666666666,2,"<a href=\"Policies\/ProjectPolicy.php.html#15\">App\\Policies\\ProjectPolicy::view<\/a>"],[100,1,"<a href=\"Policies\/ProjectPolicy.php.html#26\">App\\Policies\\ProjectPolicy::create<\/a>"],[66.66666666666666,2,"<a href=\"Policies\/ProjectPolicy.php.html#32\">App\\Policies\\ProjectPolicy::update<\/a>"],[66.66666666666666,2,"<a href=\"Policies\/ProjectPolicy.php.html#43\">App\\Policies\\ProjectPolicy::delete<\/a>"],[100,2,"<a href=\"Policies\/TaskPolicy.php.html#9\">App\\Policies\\TaskPolicy::viewAny<\/a>"],[40,3,"<a href=\"Policies\/TaskPolicy.php.html#18\">App\\Policies\\TaskPolicy::view<\/a>"],[100,1,"<a href=\"Policies\/TaskPolicy.php.html#33\">App\\Policies\\TaskPolicy::create<\/a>"],[40,3,"<a href=\"Policies\/TaskPolicy.php.html#38\">App\\Policies\\TaskPolicy::update<\/a>"],[0,1,"<a href=\"Policies\/TaskPolicy.php.html#53\">App\\Policies\\TaskPolicy::delete<\/a>"],[100,1,"<a href=\"Providers\/AppServiceProvider.php.html#12\">App\\Providers\\AppServiceProvider::register<\/a>"],[100,1,"<a href=\"Providers\/AppServiceProvider.php.html#20\">App\\Providers\\AppServiceProvider::boot<\/a>"],[0,1,"<a href=\"Providers\/AuthServiceProvider.php.html#21\">App\\Providers\\AuthServiceProvider::boot<\/a>"],[100,1,"<a href=\"Services\/AbstractService.php.html#17\">App\\Services\\AbstractService::getUser<\/a>"],[100,0,"<a href=\"Services\/AbstractService.php.html#25\">App\\Services\\AbstractService::getModelClass<\/a>"],[100,1,"<a href=\"Services\/AbstractService.php.html#30\">App\\Services\\AbstractService::query<\/a>"],[100,5,"<a href=\"Services\/AbstractService.php.html#40\">App\\Services\\AbstractService::applyCommonFilters<\/a>"],[0,4,"<a href=\"Services\/AbstractService.php.html#63\">App\\Services\\AbstractService::applyUserFilters<\/a>"],[75,4,"<a href=\"Services\/AbstractService.php.html#76\">App\\Services\\AbstractService::applyProjectUserFilters<\/a>"],[75,4,"<a href=\"Services\/AbstractService.php.html#89\">App\\Services\\AbstractService::applyTaskUserFilters<\/a>"],[0,1,"<a href=\"Services\/AbstractService.php.html#102\">App\\Services\\AbstractService::getPaginatedResults<\/a>"],[0,1,"<a href=\"Services\/AbstractService.php.html#110\">App\\Services\\AbstractService::logError<\/a>"],[100,1,"<a href=\"Services\/AbstractService.php.html#126\">App\\Services\\AbstractService::create<\/a>"],[100,1,"<a href=\"Services\/AbstractService.php.html#140\">App\\Services\\AbstractService::update<\/a>"],[0,1,"<a href=\"Services\/AbstractService.php.html#149\">App\\Services\\AbstractService::delete<\/a>"],[100,1,"<a href=\"Services\/CommentService.php.html#14\">App\\Services\\CommentService::getModelClass<\/a>"],[100,1,"<a href=\"Services\/CommentService.php.html#22\">App\\Services\\CommentService::getSearchableColumns<\/a>"],[88.88888888888889,10,"<a href=\"Services\/CommentService.php.html#34\">App\\Services\\CommentService::getAllComments<\/a>"],[62.5,2,"<a href=\"Services\/CommentService.php.html#93\">App\\Services\\CommentService::getTaskComments<\/a>"],[57.14285714285714,2,"<a href=\"Services\/CommentService.php.html#117\">App\\Services\\CommentService::createComment<\/a>"],[25,2,"<a href=\"Services\/CommentService.php.html#138\">App\\Services\\CommentService::updateComment<\/a>"],[25,2,"<a href=\"Services\/CommentService.php.html#154\">App\\Services\\CommentService::deleteComment<\/a>"],[100,1,"<a href=\"Services\/ProjectService.php.html#14\">App\\Services\\ProjectService::getModelClass<\/a>"],[100,1,"<a href=\"Services\/ProjectService.php.html#22\">App\\Services\\ProjectService::getSearchableColumns<\/a>"],[70,2,"<a href=\"Services\/ProjectService.php.html#33\">App\\Services\\ProjectService::getAllProjects<\/a>"],[78.57142857142857,2,"<a href=\"Services\/ProjectService.php.html#63\">App\\Services\\ProjectService::getDashboardProjects<\/a>"],[80,2,"<a href=\"Services\/ProjectService.php.html#92\">App\\Services\\ProjectService::getProjectStatistics<\/a>"],[66.66666666666666,2,"<a href=\"Services\/ProjectService.php.html#123\">App\\Services\\ProjectService::createProject<\/a>"],[50,2,"<a href=\"Services\/ProjectService.php.html#149\">App\\Services\\ProjectService::updateProject<\/a>"],[40,2,"<a href=\"Services\/ProjectService.php.html#170\">App\\Services\\ProjectService::deleteProject<\/a>"],[100,1,"<a href=\"Services\/ProjectService.php.html#190\">App\\Services\\ProjectService::generateProjectsCacheKey<\/a>"],[66.66666666666666,2,"<a href=\"Services\/ProjectService.php.html#203\">App\\Services\\ProjectService::clearProjectCaches<\/a>"],[25,6,"<a href=\"Services\/ProjectService.php.html#229\">App\\Services\\ProjectService::clearCacheByPattern<\/a>"],[100,1,"<a href=\"Services\/TaskAssignmentService.php.html#18\">App\\Services\\TaskAssignmentService::getModelClass<\/a>"],[100,4,"<a href=\"Services\/TaskAssignmentService.php.html#33\">App\\Services\\TaskAssignmentService::assignTask<\/a>"],[100,1,"<a href=\"Services\/TaskAssignmentService.php.html#77\">App\\Services\\TaskAssignmentService::unassignTask<\/a>"],[100,1,"<a href=\"Services\/TaskAssignmentService.php.html#96\">App\\Services\\TaskAssignmentService::reassignTask<\/a>"],[100,4,"<a href=\"Services\/TaskAssignmentService.php.html#110\">App\\Services\\TaskAssignmentService::validateAssignment<\/a>"],[90.9090909090909,7,"<a href=\"Services\/TaskAssignmentService.php.html#141\">App\\Services\\TaskAssignmentService::validateBusinessRules<\/a>"],[71.42857142857143,6,"<a href=\"Services\/TaskAssignmentService.php.html#173\">App\\Services\\TaskAssignmentService::userCanBeAssignedToProject<\/a>"],[100,3,"<a href=\"Services\/TaskAssignmentService.php.html#205\">App\\Services\\TaskAssignmentService::getTasksAssignedToUser<\/a>"],[33.33333333333333,3,"<a href=\"Services\/TaskAssignmentService.php.html#228\">App\\Services\\TaskAssignmentService::sendTaskAssignmentNotification<\/a>"],[100,1,"<a href=\"Services\/TaskService.php.html#15\">App\\Services\\TaskService::getModelClass<\/a>"],[100,1,"<a href=\"Services\/TaskService.php.html#23\">App\\Services\\TaskService::getSearchableColumns<\/a>"],[85,10,"<a href=\"Services\/TaskService.php.html#34\">App\\Services\\TaskService::getAllTasks<\/a>"],[66.66666666666666,3,"<a href=\"Services\/TaskService.php.html#92\">App\\Services\\TaskService::getProjectTasks<\/a>"],[66.66666666666666,4,"<a href=\"Services\/TaskService.php.html#121\">App\\Services\\TaskService::createTask<\/a>"],[62.5,4,"<a href=\"Services\/TaskService.php.html#148\">App\\Services\\TaskService::updateTask<\/a>"],[25,2,"<a href=\"Services\/TaskService.php.html#172\">App\\Services\\TaskService::deleteTask<\/a>"],[57.14285714285714,2,"<a href=\"Services\/TaskService.php.html#190\">App\\Services\\TaskService::assignTask<\/a>"],[25,2,"<a href=\"Services\/TaskService.php.html#213\">App\\Services\\TaskService::updateTaskStatus<\/a>"],[45.45454545454545,6,"<a href=\"Services\/TaskService.php.html#231\">App\\Services\\TaskService::sendTaskAssignmentNotification<\/a>"],[0,2,"<a href=\"Traits\/CommonQueryScopes.php.html#16\">App\\Traits\\CommonQueryScopes::scopeFilterByStatus<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#32\">App\\Traits\\CommonQueryScopes::scopeSearchByTitle<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#44\">App\\Traits\\CommonQueryScopes::scopeFilterByStatuses<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#56\">App\\Traits\\CommonQueryScopes::scopeSearchByTitleInsensitive<\/a>"],[0,2,"<a href=\"Traits\/CommonQueryScopes.php.html#68\">App\\Traits\\CommonQueryScopes::scopeExcludeStatus<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#84\">App\\Traits\\CommonQueryScopes::scopeSearchByTitleAndDescription<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#98\">App\\Traits\\CommonQueryScopes::scopeActive<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#109\">App\\Traits\\CommonQueryScopes::scopeCompleted<\/a>"],[0,1,"<a href=\"Traits\/CommonQueryScopes.php.html#120\">App\\Traits\\CommonQueryScopes::scopePending<\/a>"],[100,3,"<a href=\"Traits\/UserScoped.php.html#15\">App\\Traits\\UserScoped::bootUserScoped<\/a>"],[100,1,"<a href=\"Traits\/UserScoped.php.html#27\">App\\Traits\\UserScoped::withoutUserScope<\/a>"],[0,1,"<a href=\"Traits\/UserScoped.php.html#33\">App\\Traits\\UserScoped::forUser<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>
